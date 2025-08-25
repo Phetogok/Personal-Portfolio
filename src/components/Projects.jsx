@@ -13,26 +13,26 @@ const projects = [
     title: 'Chess Tournament Application',
     description: 'Developed a Tournament Management System with user authentication, dashboard, member management, and calendar view using Django.',
     image: chess,
-    github: 'https://github.com/yourname/tournament-system',
-    demo: 'https://yourliveapp.com/tournament'
+    github: 'https://github.com/Phetogok/Chess-Tournament-App-',
+    demo: 'https://chess-tournament-app.onrender.com'
   },
   {
     title: 'Car Rental Management System',
     description: 'Developed a modern Admin Dashboard for a car rental business using React.js and TailwindCSS',
     image: car,
-    github: 'https://github.com/yourname/tournament-system',
-    demo: 'https://yourliveapp.com/tournament'
+    github: 'https://github.com/Phetogok/Car-Rental-Management-System',
+    demo: 'https://car-rental-2v5k.onrender.com'
   },
   {
     title: 'Al Lottery Predictor Application',
     description: 'A predictive tool that uses AI models and historical data to generate likely Powerball or Lotto number combinations',
     image: lottery,
-    github: 'https://github.com/yourname/tournament-system',
-    demo: 'https://yourliveapp.com/tournament'
+    github: 'https://github.com/Phetogok/AI-Lottery-Predictor2',
+    demo: 'https://ai-lottery-predictor2.onrender.com'
   },
   {
     title: 'AI ChatBot',
-    description: 'An AI-powered chatbot built with Python and Django, capable of understanding and responding to user queries in natural language.',
+    description: 'In process please be patient',
     image: chatbot,
     github: 'https://github.com/yourname/tournament-system',
     demo: 'https://yourliveapp.com/tournament'
@@ -41,12 +41,9 @@ const projects = [
     title: 'Personal Portfolio Website',
     description: 'A responsive portfolio website to showcase my projects and skills, built with React and styled-components.',
     image: person,
-    github: 'https://github.com/yourname/tournament-system',
+    github: 'https://github.com/Phetogok/Personal-Portfolio',
     demo: 'https://yourliveapp.com/tournament'
   },
-  
- 
-  // ...add other projects
 ];
 
 export default function Projects() {
@@ -71,3 +68,4 @@ export default function Projects() {
     </section>
   );
 }
+
